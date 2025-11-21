@@ -1,0 +1,19 @@
+{
+  "type": "module",
+  "name": "discord-invite-bot",
+  "version": "1.0.0",
+  "description": "A Discord bot that tracks invite counts and displays a leaderboard.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "register": "node commands/registerCommands.js"
+  },
+  "keywords": ["discord", "bot", "invites", "leaderboard"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.19.0"
+  }
+}
